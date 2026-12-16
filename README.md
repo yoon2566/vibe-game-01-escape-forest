@@ -2,7 +2,7 @@
 
 지하 숲에서 괴물의 마음을 읽을지, 힘으로 길을 열지 고르는 이야기 게임입니다. AI 코딩 도구로 만들고 고친 선택형 RPG 예시입니다.
 
-- 바로 하기: https://vibe-game-gallery.yoon2566.workers.dev/game-01
+- 바로 하기: https://yoon2566.github.io/vibe-game-01-escape-forest/
 - 조작: WASD·방향키 이동 / Shift 달리기 / E 조사 / Space 공격
 - 살펴볼 점: 선택지에 따라 갈라지는 이야기와 회피 전투
 
